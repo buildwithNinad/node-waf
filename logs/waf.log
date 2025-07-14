@@ -1,0 +1,17 @@
+warn: Rule Triggered [SQL Injection] - IP: ::1 {"timestamp":"2025-07-14T09:06:32.582Z"}
+warn: Rule Triggered [SQL Injection] - IP: ::1 {"timestamp":"2025-07-14T09:07:52.772Z"}
+warn: Rule Triggered [SQL Injection] - IP: ::1 {"timestamp":"2025-07-14T09:08:12.433Z"}
+warn: Rule Triggered [LFI Attack] - IP: ::1 {"timestamp":"2025-07-14T09:08:43.795Z"}
+warn: Blocked Blacklisted IP: ::1 {"timestamp":"2025-07-14T09:15:58.254Z"}
+warn: Blocked Blacklisted IP: ::1 {"timestamp":"2025-07-14T09:17:17.606Z"}
+warn: Blocked Blacklisted IP: ::1 {"timestamp":"2025-07-14T09:17:56.923Z"}
+warn: Blocked Blacklisted IP: ::1 {"timestamp":"2025-07-14T09:18:04.305Z"}
+warn: Blocked Blacklisted IP: ::1 {"timestamp":"2025-07-14T09:23:19.854Z"}
+warn: Blocked Blacklisted IP: ::1 {"timestamp":"2025-07-14T09:27:36.322Z"}
+warn: Blocked Blacklisted IP: ::1 {"timestamp":"2025-07-14T09:27:37.506Z"}
+warn: Blocked Blacklisted IP: ::1 {"timestamp":"2025-07-14T09:27:37.700Z"}
+warn: Blocked Blacklisted IP: ::1 {"timestamp":"2025-07-14T09:27:37.919Z"}
+warn: Blocked Blacklisted IP: ::1 {"timestamp":"2025-07-14T09:27:50.002Z"}
+warn: Blocked Blacklisted IP: ::1 {"timestamp":"2025-07-14T09:27:53.957Z"}
+warn: Blocked Blacklisted IP: ::1 {"timestamp":"2025-07-14T09:27:54.670Z"}
+warn: Rule Triggered [SQL Injection] - IP: ::1 {"timestamp":"2025-07-14T09:29:38.752Z"}
