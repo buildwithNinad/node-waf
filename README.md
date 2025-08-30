@@ -26,3 +26,5 @@ Access Logs
 WAF Logs
 
 ![](https://cdn.discordapp.com/attachments/1160261615929802883/1394257286465060996/image.png?ex=687626c9&is=6874d549&hm=7e6875af1109a6479dba460b11c63bd21068cb97b4d21d686e2efde854756892&)
+
+changes
